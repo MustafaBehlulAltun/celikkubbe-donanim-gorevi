@@ -2,7 +2,7 @@
 
 ## Hakkımda
 
-Merhaba, ben Mustafa Behlül Altun. Kocaeli Üniversitesi Elektronik ve Haberleşme Mühendişliği 2.sınıf öğrencisiyim. Takımda Elektronik, Güç Dağıtımı ve PCB alanında çalışmak istiyorum. Özellikle PCB tasarımı konusuna ilgi duyuyorum ve KiCad, Altıum ve lehim ile ilgili deneyimim var.
+Merhaba, ben Mustafa Behlül Altun. Kocaeli Üniversitesi Elektronik ve Haberleşme Mühendişliği 2.sınıf öğrencisiyim. Takımda Elektronik, Güç Dağıtımı ve PCB alanında çalışmak istiyorum. Özellikle PCB tasarımı konusuna ilgi duyuyorum ve KiCad, Altium ve lehim ile ilgili deneyimim var.
 
 ## İçerik
 
